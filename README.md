@@ -14,10 +14,10 @@ Demonstrates how basic shells work using Unix system calls such as fork, exec, a
 
 
 ## Example
-myshell> ls
-myshell> pwd
-myshell> cd ..
-myshell> exit
+- myshell> ls
+- myshell> pwd
+- myshell> cd ..
+- myshell> exit
 
 
 ## How it works
